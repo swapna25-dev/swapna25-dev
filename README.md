@@ -1,30 +1,9 @@
 Hi , I'm Swapna
+Final-year Computer Science Engineering student with hands-on experience in Machine Learning and Python-based
+application development. Skilled in predictive modeling using regression, classification, and XGBoost, along with data
+preprocessing, exploratory data analysis, and model evaluation. Developed healthcare premium and credit risk prediction
+projects and built interactive ML applications using Streamlit. Interested in developing practical AI-driven solutions.
 
- CSE Student
- Interested in Software Development and Data Analysis
-
- Skills
-
-- Python
-- SQL
-- NumPy
-- Pandas
-- Matplotlib
-
- Currently Learning
-
-- Data Analysis
-- Machine Learning
-- Building real-world projects
-
- Career Goal
-
-My goal is to become a Software Engineer and build useful applications that solve real-world problems.
-
- Projects
-
-I will upload my projects here regularly.
-
- Contact
+Contact
 
 Email: adaviswapna23@gmail.com
